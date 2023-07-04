@@ -49,7 +49,7 @@ Called when pressed a button from the mouse.
 ### mouseReleased(button, x, y):
 Called when released a button from the mouse.  
   
-- `button`: `number` The pressed button. Its value is 1 for left button. Its value is 2 for middle button.Its value is 3 for right button.
+- `button`: `number` The pressed button. Its value is 1 for left button. Its value is 2 for middle button. Its value is 3 for right button.
 - `x`: `number` X coordinate of the mouse when the event happend.
 - `y`: `number` Y coordinate of the mouse when the event happend.
 
@@ -65,5 +65,8 @@ Called when the mouse wheel moves.
 - `x`: `number` X coordinate of the mouse when the event happend.
 - `y`: `number` Y coordinate of the mouse when the event happend.
 - `dy`: `number` Is -1 if scrolled down. Is 1 if scrolled up.
-
-**Wiki Work In Progress**
+  
+### Joystick Events:  
+Wiki Page WIP.  
+  
+**NOTE: These Events are also called in plugins**
