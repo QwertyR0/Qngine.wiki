@@ -97,4 +97,4 @@ export function draw(w, graphics, pl){
 }
 ```
 
-To get more Information about the game file and the events visit [this page](#)
+To get more Information about the game file and the events visit [this page](https://github.com/QwertyR0/Qngine/wiki/Fundamentals-and-Events)
