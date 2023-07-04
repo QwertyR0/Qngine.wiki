@@ -64,7 +64,7 @@ Called when the mouse wheel moves.
   
 - `x`: `number` X coordinate of the mouse when the event happend.
 - `y`: `number` Y coordinate of the mouse when the event happend.
-- `dy`: `number` Is -1 if scrolled down. Is 1 if scrolled up.
+- `dy`: `number` Is -1 if scrolled down. Is 1 if scrolled up.  
   
 ### Joystick Events:  
 Wiki Page WIP.  
