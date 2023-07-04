@@ -4,7 +4,6 @@
 This function is needed for Qngine to work in (This might change in other versions).  
 This function will be executed before gameloop, when everything is established in Qngine. 
   
-**Arguments:**
 - `w`: `<windowInstance>` Object for information and configurement about Game and Game Window itself.
 - `pl`: `<pluginsInterface>` Object for Plugin(s) provided user interface functions.
 
@@ -12,7 +11,6 @@ This function will be executed before gameloop, when everything is established i
 This function is needed for Qngine to work in (This might change in other versions).  
 This function is where you make your calculations and arrangements.
   
-**Arguments:**
 - `w`: `<windowInstance>` Object for information and configurement about Game and Game Window itself.
 - `dt`: Time difference between previous and current frame.
 - `pl`: `<pluginsInterface>` Object for Plugin(s) provided user interface functions.
@@ -22,7 +20,6 @@ This function is needed for Qngine to work in (This might change in other versio
 This function is where you do the drawing for your game.  
 Runs every frame.  
   
-**Arguments:**
 - `w`: `<windowInstance>` Object for information and configurement about Game and Game Window itself.  
 - `graphics`: `<graphicsInstance>` Object to be used for drawing graphics.  
 - `pl`: `<pluginsInterface>` Object for Plugin(s) provided user interface functions.  
