@@ -5,6 +5,15 @@ After you installed Qngine, there are several things you need to know:
 - **Qngine is only tested in Node `version 20.2.0`:** This doesn't mean it only works in the that specific version. It should be fine in versions greater than `16.0.0`.
 - **You Should Expect Bugs:** This library is just so new and I don't spend all of my time on Qngine.
 
+## Running your game:
+Considering you have [**node.js**](https://nodejs.org/en) and Qngine installed on your system, and created a game folder with `config.json` and your game file coded 😀, open a command line and write the command:
+```bash
+node PATH-TO-QNGINE-FOLDER/src/engine.js PATH-TO-YOUR-GAME-FOLDER/
+```  
+Don't forget to replace these `"PATH-TO-QNGINE-FOLDER"` and `"PATH-TO-YOUR-GAME-FOLDER"` placeholders
+
+Note: I generally put the game folder inside of the Qngine folder so the command doesn't become complex. For example:
+`node ./src/engine.js ./game`.
 ## Model of The `config.json`:
 
 An Example for `config.json`:
@@ -49,4 +58,26 @@ It should contain a number. Default value for `"y"` is `300` (Value might change
 
 ### `"borderless"`:
 This is the setting for making the game window borderless. It should contain a boolean value.  
-Default value is `false`
+It's default value is `false`.
+
+### `"imageSmoothing"`:
+Qngine uses [**Canvas**](https://github.com/Automattic/node-canvas) for rendering graphics. `"imageSmoothing"` is part of **Canvas Api**, You can get more information [here](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/imageSmoothingEnabled).  
+`"imageSmoothing"` Should contain a boolean value.  
+It's default value is `true`.
+
+### `"icon"`:
+This is the setting for adding an icon on the game window. It should contain a string(path to icon file).  
+Defaulty there will be a **node.js** icon on the game window.
+
+Note: There might be some performance issues while using `"icon"`.
+
+### `"enableWhiteByDefault"`:
+This sets the default color "white" from "black" so you don't always have to manually change it to "white" while working with graphcis.  
+It should contain a boolean value.  
+It's default value is `false`.
+
+Note: This feature is experimental so if you encounture any issues please create an issue on github.
+
+## Model of The Game File:
+
+Work In Progress...
