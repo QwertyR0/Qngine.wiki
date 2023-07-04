@@ -1,7 +1,7 @@
 # Welcome to The Wiki of Qngine!
 After you installed Qngine, there are several things you need to know:
 - **A Game Folder is Necessary:** Qngine searches for config.json inside the game folder. Also, you run your game by passing your game folder's path as an argument.
-- **`config.json` is Necessary:** Qngine looks up for the `gameFile` inside of the config.json. Its name has to be `config.json`. It should not be in another folder, inside of the game folder.
+- **`config.json` is Necessary:** Qngine looks up for the `gameFile` inside of the `config.json`. Its name has to be `config.json`. It should not be in another folder, inside of the game folder.
 - **Qngine is only tested in Node `version 20.2.0`:** This doesn't mean it only works in the that specific version. It should be fine in versions greater than `16.0.0`.
 - **You Should Expect Bugs:** This library is just so new and I don't spend all of my time on Qngine.
 
@@ -76,8 +76,25 @@ This sets the default color "white" from "black" so you don't always have to man
 It should contain a boolean value.  
 It's default value is `false`.
 
-Note: This feature is experimental so if you encounture any issues please create an issue on github.
+Note: This feature is experimental so if you encounter any issues please create an issue on github.
 
 ## Model of The Game File:
+The game file is the place where your main game code will execute.  
+All of the functions that are going to be called by Qngine needs to be exported(this includes Qngine events and plugin events). Other functions for your game doesn't need to be exported.
+  
+In this version of Qngine there are 3 necessary functions these are:  
+`init()`, `loop()`, `draw()`.
 
-Work In Progress...
+An example for game file:
+```js
+export async function init(w, pl){
+}
+
+export function loop(w, dt, pl){
+}
+
+export function draw(w, graphics, pl){
+}
+```
+
+To get more Information about the game file and the events visit [this page](#)
