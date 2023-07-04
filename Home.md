@@ -58,12 +58,12 @@ It should contain a number. Default value for `"y"` is `300` (Value might change
 
 ### `"borderless"`:
 This is the setting for making the game window borderless. It should contain a boolean value.  
-It's default value is `false`.
+Its default value is `false`.
 
 ### `"imageSmoothing"`:
 Qngine uses [**Canvas**](https://github.com/Automattic/node-canvas) for rendering graphics. `"imageSmoothing"` is part of **Canvas Api**, You can get more information [here](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/imageSmoothingEnabled).  
 `"imageSmoothing"` Should contain a boolean value.  
-It's default value is `true`.
+Its default value is `true`.
 
 ### `"icon"`:
 This is the setting for adding an icon on the game window. It should contain a string(path to icon file).  
@@ -74,7 +74,7 @@ Note: There might be some performance issues while using `"icon"`.
 ### `"enableWhiteByDefault"`:
 This sets the default color "white" from "black" so you don't always have to manually change it to "white" while working with graphcis.  
 It should contain a boolean value.  
-It's default value is `false`.
+Its default value is `false`.
 
 Note: This feature is experimental so if you encounter any issues please create an issue on github.
 
