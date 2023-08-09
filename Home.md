@@ -11,9 +11,8 @@ Considering you have [**node.js**](https://nodejs.org/en) and Qngine installed o
 node PATH-TO-QNGINE-FOLDER/src/engine.js PATH-TO-YOUR-GAME-FOLDER/
 ```  
 Don't forget to replace these `"PATH-TO-QNGINE-FOLDER"` and `"PATH-TO-YOUR-GAME-FOLDER"` placeholders
-
-Note: I generally put the game folder inside of the Qngine folder so the command doesn't become complex. For example:
-`node ./src/engine.js ./game`.
+  
+**Note:** As a common practice of mine, I usually place the game folder within the Qngine directory to maintain simplicity in the command structure. For example, my commands would resemble: ```node ./src/engine.js ./game```.
 ## Model of The `config.json`:
 
 An Example for `config.json`:
