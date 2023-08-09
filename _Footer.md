@@ -1,1 +1,1 @@
-**Hi, Wiki is currently being build so the thing that you are looking for might not be here yet. I am expecting to finish the wiki in a week. Thank you for your patience!**
+**Hi, Wiki is currently being build so the thing that you are looking for might not be here yet. Thank you for your understanding!**
